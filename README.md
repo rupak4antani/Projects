@@ -12,6 +12,7 @@ A collection of my academic, research and personal projects in Digtial VLSI Desi
 * **Logic BIST Implementation in Verilog**
 * **Neuromorphic Computing Accelerator**
 * **NoC Design for Transformer Accelerators**
+* **Power-Aware Systolic Tensor Unit**
 * **Quadrature Down Converter Design**
 * **Rail-to-Rail OTA Design in Cadence Virtuoso**
 * **UPS Downtime Detection**
